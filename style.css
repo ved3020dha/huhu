@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+/* body and background */
+body {
+  margin: 0;
+  background: #fff0f3;
+  font-family: "Georgia", serif;
+  overflow: hidden;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* Envelope */
+.envelope {
+  width: 220px;
+  height: 140px;
+  background: #ffb7c5;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: floatEnvelope 3s ease-in-out infinite;
+}
+
+.envelope-text {
+  position: absolute;
+  bottom: -40px;
+  width: 100%;
+  text-align: center;
+  color: #b03060;
+}
+
+@keyframes floatEnvelope {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Letter */
+.letter {
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  max-width: 600px;
+  border-radius: 20px;
+  text-align: center;
+  animation: letterOpen 2.5s ease forwards;
+  box-shadow: 0 0 40px rgba(255,182,193,0.6);
+}
+
+@keyframes letterOpen {
+  from { opacity: 0; transform: scale(0.95) translateY(40px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.letter p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #ff8fa3;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hearts */
+.heart {
+  position: fixed;
+  top: -20px;
+  font-size: 20px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+
+/* 💌 Opening */
+.letter {
+  font-size: 120px;
+  color: #e07a8c;
+  animation: fadeIn 2s ease;
+}
+
+.opening-text {
+  max-width: 600px;
+  margin: 20px;
+  animation: fadeIn 3s ease;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #e07a8c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* 🌸 Sections */
+.sections-container {
+  display: flex;
+  gap: 80px;
+}
+
+.sections-container img {
+  width: 180px;
+  cursor: pointer;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* 💖 Hidden */
+#hidden img {
+  width: 350px;
+  animation: fadeIn 1.5s ease;
+}
+
+/* 🔁 Restart */
+#restart {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}

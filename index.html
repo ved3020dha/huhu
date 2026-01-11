@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For my kuchupuchu♥️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<link rel="stylesheet" href="style.css">
+
+<div id="opening" class="screen active">
+  <div class="envelope" onclick="openLetter()">
+    <div class="envelope-text">Click to open 💌</div>
+  </div>
+</div>
+
+<div id="letterScreen" class="screen">
+  <div class="letter">
+    <p>
+      Love is the quiet way my heart leans toward you without asking permission.
+      It’s the warmth that settles in my chest when I think of your smile,
+      the calm that follows your voice like a promise I didn’t know I was waiting for.
+      <br><br>
+      Loving you feels like gravity—gentle, inevitable, and absolute.
+      And if love had a heartbeat, my dearest, it would sound like yours.
+    </p>
+    <button onclick="goToSections()">Continue</button>
+  </div>
+</div>
+
+<div id="sections" class="screen">
+  <!-- we’ll add main sections next -->
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="the_metro_proposal.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+<!-- 🌸 MAIN SECTIONS -->
+<div id="sections" class="screen">
+  <div class="sections-container">
+    <img src="section1.png" onclick="openSection(1)">
+    <img src="section2.png" onclick="openSection(2)">
+    <img src="section3.png" onclick="openSection(3)">
+  </div>
+</div>
+
+<!-- 💖 HIDDEN MESSAGES -->
+<div id="hidden" class="screen">
+  <img id="hiddenImage">
+  <button onclick="nextHidden()">Next</button>
+</div>
+
+<!-- 🔁 RESTART -->
+<button id="restart" onclick="restart()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
